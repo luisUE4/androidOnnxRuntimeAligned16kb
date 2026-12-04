@@ -1,10 +1,11 @@
 # ONNX Runtime Android 16KB Page-Aligned Native Libraries (`arm64-v8a`)
 
-Rrecompiled native shared libraries (`.so`) for **ONNX Runtime** and **ONNX Runtime Extensions** targeting Android `arm64-v8a`, built with 16 KB memory page alignment (`-Wl,-z,max-page-size=16384`).
+Recompiled native shared libraries (`.so`) for **ONNX Runtime** and **ONNX Runtime Extensions** targeting Android `arm64-v8a`, built with 16 KB memory page alignment (`-Wl,-z,max-page-size=16384`).
 
 This repository helps Android developers meet Google Play's **16 KB page size compatibility requirement** for Android 15+ (API level 35+) devices without having to set up the C++ NDK toolchain locally.
 
-GIVE ME A GITHUB STAR :)
+## GIVE ME A GITHUB STAR :)
+
 
 ## 📦 Included Libraries (`arm64-v8a`)
 
