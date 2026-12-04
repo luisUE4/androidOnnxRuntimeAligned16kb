@@ -18,7 +18,7 @@ This repository helps Android developers meet Google Play's **16 KB page size co
 
 ## ⬇️ Download
 
-Get the `.zip` archive with the precompiled binaries from the [GitHub Releases page](https://github.com/luisUE4/androidOnnxRuntimeAligned16kb/releases).
+Get the `.zip` archive with the precompiled binaries from the [Releases page](https://github.com/luisUE4/androidOnnxRuntimeAligned16kb/releases).
 
 ## ⚖️ License & Credits
 
